@@ -12,7 +12,7 @@ I build web applications with TypeScript, React, and ASP.NET Core, from workflow
 | --- | --- |
 | [IstraFlow](https://github.com/atsymuzaffer/IstraFlow) | Visual workflow designer for requests and approvals, with conditional routing. [Live demo](https://istraflow.vercel.app/) |
 | [NetFolio](https://github.com/atsymuzaffer/netfolio) | Self-hosted ASP.NET Core 8 portfolio and admin CMS for developers to make their own. |
-| [Florist Commerce](https://github.com/atsymuzaffer/florist-commerce) | Open-source flower and gift storefront with checkout, order management, and an administration panel. |
+| [Bloomcart](https://github.com/atsymuzaffer/bloomcart) | Open-source flower and gift storefront with checkout, order management, and an administration panel. |
 
 ## Tech stack
 
